@@ -1,0 +1,7 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(ls -la \"/c/Users/artem/Downloads/Lab_04_Acne_Detection_Independent_Work.ipynb\" \"/c/Users/artem/Desktop/Comp_Vision/Lab04_AcneDetection_Artem_Harminovich.ipynb\" 2>&1)"
+    ]
+  }
+}
